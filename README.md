@@ -38,7 +38,7 @@ The system was designed to automate administrative workflows that normally requi
 ---
 
 ## Project Structure
-
+```
 medical-form-automation
 │
 ├── app/
@@ -55,23 +55,26 @@ medical-form-automation
 ├── requirements.txt
 ├── .env.example
 └── README.md
-
+```
 ---
 
 ## Setup
 
 Install dependencies:
+```
 pip install -r requirements.txt
+```
 
 Configure environment variables using `.env`:
-
+```
 SMTP_USER=your_email@example.com
 SMTP_PASSWORD=your_app_password
-
+```
 
 Run the automation:
+```
 python app/main.py
-
+```
 ---
 
 ## Notes
