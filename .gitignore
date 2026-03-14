@@ -1,0 +1,16 @@
+# environment
+.env
+
+# credentials
+service_account.json
+
+# local outputs
+output/
+generated_pdf/
+
+# python cache
+__pycache__/
+*.pyc
+
+# sensitive reference files
+original_reference_code.py
